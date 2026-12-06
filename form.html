@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запропонувати місто — Мої 3 найкращі міста світу</title>
+</head>
+<body>
+  <header>
+    <h1>Мої 3 найкращі міста світу</h1>
+    <nav>
+      <a href="index.html">Головна</a> |
+      <a href="city-lviv.html">Львів</a> |
+      <a href="city-paris.html">Париж</a> |
+      <a href="city-tokyo.html">Токіо</a> |
+      <a href="form.html">Запропонувати місто</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Запропонувати місто для наступного рейтингу</h2>
+      <form action="#" method="get">
+        <p>
+          <label for="name">Ваше ім'я:</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="city">Назва міста:</label>
+          <input type="text" id="city" name="city" required>
+        </p>
+        <p>
+          <label for="country">Країна:</label>
+          <select id="country" name="country" required>
+            <option value="">— оберіть країну —</option>
+            <option value="ua">Україна</option>
+            <option value="pl">Польща</option>
+            <option value="cz">Чехія</option>
+            <option value="it">Італія</option>
+            <option value="other">Інша</option>
+          </select>
+        </p>
+        <fieldset>
+          <legend>Тип пропозиції:</legend>
+          <input type="radio" id="t-visit" name="type" value="visit" checked>
+          <label for="t-visit">Місто для відвідування</label>
+          <input type="radio" id="t-live" name="type" value="live">
+          <label for="t-live">Місто для життя</label>
+        </fieldset>
+        <p>
+          <label for="why">Чому варто відвідати це місто?</label><br>
+          <textarea id="why" name="why" rows="5" cols="40" required></textarea>
+        </p>
+        <p>
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">Погоджуюсь з обробкою моїх даних</label>
+        </p>
+        <button type="submit">Надіслати</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Автор: Бейгул Володимир, група КН-42, ВСП ФКІТ НУ «Львівська політехніка».</p>
+    <p>Лабораторна робота 1 з дисципліни «WEB-програмування», 2026.</p>
+  </footer>
+</body>
+</html>
